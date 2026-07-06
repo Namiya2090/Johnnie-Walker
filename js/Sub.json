@@ -1,0 +1,42 @@
+[
+    {
+        "key": "whiskey",
+        "source": [
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/BlackLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/BlackLabel.png",
+                "alt": "Black Label",
+                "name": "조니워커 블랙",
+                "href": "#BlackLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/DoubleBlack.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/DoubleBlack.png",
+                "alt": "Double Black",
+                "name": "조니워커 더블 블랙",
+                "href": "#DoubleBlack"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/GoldLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/GoldLabel.png",
+                "alt": "Gold Label",
+                "name": "조니워커 골드 리저브",
+                "href": "#GoldLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/GreenLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/GreenLabel.png",
+                "alt": "Green Label",
+                "name": "조니워커 그린",
+                "href": "#GreenLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/BlueLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/BlueLabel.png",
+                "alt": "Blue Label",
+                "name": "조니워커 블루",
+                "href": "#BlueLabel"
+            }
+        ]
+    }
+]

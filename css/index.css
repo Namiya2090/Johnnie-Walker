@@ -1,0 +1,199 @@
+@charset "utf-8";
+
+/* 배너 슬라이드 */
+#mainBanner {
+    position: relative;
+    min-width: 1320px;
+    margin-top: 70px;
+    overflow: hidden;
+}
+
+/* 배너 이미지 목록 */
+#bannerList { display: flex; }
+
+/* 배너 이미지 */
+#bannerList > li { width: 100%; }
+#bannerList > li > a { width: 100%; }
+#bannerList > li > a > img { display: block; width: 100%; }
+
+/* 인디케이터 목록 */
+#indicator {
+    position: absolute;
+    bottom: 30px; left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 24px;
+}
+
+/* 인디케이터 불릿 */
+#indicator > li {
+    width: 15px; height: 15px;
+    border-radius: 100%;
+    background-color: var(--white-color);
+    cursor: pointer;
+}
+
+/* 인디케이터 불릿 활성화 */
+#indicator > li.on { background-color: var(--main-color); }
+
+/* ------------------------------ */
+
+/* 위스키 */
+
+/* 컨테이너 */
+#whiskey > div { display: flex; justify-content: space-between; }
+
+/* 위스키 슬라이드 버튼 */
+.button_50 { margin-top: 180px; }
+
+/* 위스키 슬라이드 버튼 아이콘 */
+.button_50 > svg { width: 15px; height: 25px; }
+
+/* 위스키 슬라이드 컨테이너 */
+#whiskey > div > div { width: 1132px; overflow: hidden; }
+
+/* 위스키 슬라이드 목록 */
+#whiskeyList { display: flex; gap: 44px; }
+
+/* 위스키 슬라이드 항목 */
+#whiskeyList > li { text-align: center; }
+
+/* 위스키 슬라이드 항목 이미지 배치 */
+#whiskeyList > li > a:nth-child(1) {
+    position: relative;
+    width: 250px; height: 400px;
+}
+
+/* 위스키 슬라이드 항목 이미지 오버레이 */
+#whiskeyList > li > a:nth-child(1) > div {
+    display: flex;
+    align-items: center; justify-content: center;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transition: opacity var(--animate);
+}
+
+/* 위스키 슬라이드 항목 이미지 오버레이 마우스 효과 */
+#whiskeyList > li > a:nth-child(1):is(:hover, :focus-visible) > div { opacity: 1; }
+
+/* 위스키 슬라이드 항목 이름 */
+#whiskeyList > li > a:nth-child(2) {
+    display: inline-block;
+    padding: 20px 0;
+    margin: 0 auto;
+    font-size: var(--font-size-25px);
+}
+
+/* 더 알아보기 */
+#whiskeyList > li > a:nth-child(3) {
+    width: 250px;
+    background-color: var(--first-sub-color);
+    line-height: 50px;
+    color: var(--white-color);
+}
+
+/* 더 알아보기 마우스 효과 */
+#whiskeyList > li > a:nth-child(3):is(:hover, :focus-visible) {
+    background-color: var(--main-color);
+    color: var(--first-sub-color);
+}
+
+/* ------------------------------ */
+
+/* 브랜드 스토리 */
+#story { min-width: 1320px; }
+
+/* 브랜드 스토리 항목 */
+#storyList > li {
+    max-width: 84.725%; min-width: 1320px;
+    height: 360px;
+    margin-top: 100px;
+    opacity: 0;
+    transition: opacity var(--animate), margin var(--animate);
+}
+
+#storyList > li:nth-child(odd) { margin-right: auto; }
+#storyList > li:nth-child(even) { margin-left: auto; }
+#storyList > li:not(:last-child) { margin-bottom: 20px; }
+
+#storyList > li:nth-child(1) { background: var(--main-color) url("../img/Home/BrandStory/Background/JohnnieWalker\'s.png") no-repeat center / cover; }
+#storyList > li:nth-child(2) { background: var(--main-color) url("../img/Home/BrandStory/Background/Progress&Challenge.png") no-repeat center / cover; }
+#storyList > li:nth-child(3) { background: var(--main-color) url("../img/Home/BrandStory/Background/Innovation.png") no-repeat center / cover; }
+#storyList > li:nth-child(4) { background: var(--main-color) url("../img/Home/BrandStory/Background/Quality&Standards.png") no-repeat center / cover; }
+#storyList > li:nth-child(5) { background: var(--main-color) url("../img/Home/BrandStory/Background/Companion.png") no-repeat center / cover; }
+
+/* 브랜드 스토리 항목 활성화 */
+#storyList > li.on { margin-top: 0; opacity: 1; }
+
+/* 브랜드 스토리 컨테이너 */
+#storyList > li > div {
+    display: flex;
+    justify-content: space-between;
+    width: 1320px;
+}
+
+#storyList > li:nth-child(odd) > div {
+    padding: 30px 30px 30px 0;
+    margin-left: auto;
+}
+#storyList > li:nth-child(even) > div {
+    flex-direction: row-reverse;
+    padding: 30px 0 30px 30px;
+    margin-right: auto;
+}
+
+/* 브랜드 스토리 타이틀 */
+h2 {
+    margin-bottom: 30px;
+    font-family: 'Cinzel', sans-serif;
+    font-size: var(--font-size-40px);
+    font-weight: var(--font-weight-medium);
+}
+
+/* 브랜드 스토리 내용 */
+#storyList > li > div > div > p {
+    width: 760px;
+    line-height: 25px;
+    word-break: keep-all;
+}
+
+/* ------------------------------ */
+
+/* 위스키 관련 */
+
+/* 위스키 관련 목록 */
+#aboutList { display: flex; gap: 44px; }
+
+/* 위스키 관련 항목 이미지 */
+#aboutList > li > a > img { margin-bottom: 20px; }
+#aboutList > li:nth-child(odd) > a > img { margin-top: 50px; }
+
+/* 위스키 관련 항목 타이틀 */
+#aboutList > li > a > p {
+    position: relative;
+    display: inline-block;
+    font-size: var(--font-size-25px);
+}
+
+/* 위스키 관련 항목 타이틀 꾸밈요소 */
+#aboutList > li > a > p::after {
+    position: absolute;
+    top: 50%; left: calc(100% + 10px);
+    content: "";
+    width: 25px; height: 2px;
+    background-color: #ffbf00;
+    transition: width var(--animate);
+}
+
+/* 위스키 관련 항목 화살표 */
+#aboutList > li > a > svg {
+    width: 10px;
+    margin: 0 0 1.25px 23px;
+    transition: margin var(--animate);
+}
+
+/* 위스키 관련 항목 마우스 효과 */
+#aboutList > li > a:is(:hover, :focus-visible) > p::after { width: 75px; }
+#aboutList > li > a:is(:hover, :focus-visible) > svg { margin-left: 73px; }

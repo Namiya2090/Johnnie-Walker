@@ -1,0 +1,28 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'Carmen Sans';
+    src: url('../font/carmen-sans/CarmenSans-Light.woff2') format('woff2'),
+        url('../font/carmen-sans/CarmenSans-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Carmen Sans';
+    src: url('../font/carmen-sans/CarmenSans-Regular.woff2') format('woff2'),
+        url('../font/carmen-sans/CarmenSans-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'LXGW WenKai KR';
+    src: url('../font/LXGW/subset-LXGWWenKaiKR-Medium.woff2') format('woff2'),
+        url('../font/LXGW/subset-LXGWWenKaiKR-Medium.woff2') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}

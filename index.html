@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jonnie Walker(Fan Portfolio Project)</title>
+    <link rel="icon" type="image/png" href="./img/Icon/favicon.png">
+    <link rel="stylesheet" href="https://meyerweb.com/eric/tools/css/reset/reset.css">
+    <link rel="stylesheet" href="./css/public.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <!-- Carmen Sans 폰트 -->
+    <link rel="stylesheet" href="./css/font.css">
+    <!-- CINZEL 폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/public.js"></script>
+    <script type="module" src="./js/index.js"></script>
+    <script>if ('scrollRestoration' in history) history.scrollRestoration = 'manual';</script>
+</head>
+<body>
+    <!-- 헤더 -->
+    <header id="header" class="fixed">
+        <!-- 검색 헤더 -->
+        <div id="SHeader" class="container">
+            <img src="./img/Logo/JohnnieWalker(Search).svg" alt="Johnnie Walker logo">
+
+            <!-- 검색창 -->
+            <form id="searchForm" class="deadCenter" action="/email" method="get">
+                <input type="text" placeholder="Search serves, whiskies and more" autocomplete="off">
+                <button class="button_30" type="submit"><p class="sr-only">Search</p></button>
+            </form> <!-- 검색창 -->
+
+            <button class="button_30" type="button"><p class="sr-only">Close Search</p></button>
+        </div> <!-- 서치 헤더 -->
+
+        <!-- 기본 헤더 -->
+        <div id="DHeader" class="container">
+            <button class="button_30" type="button"><p class="sr-only">Open side menu</p></button>
+            <a class="deadCenter" href="#home"><img src="./img/Logo/JohnnieWalker.svg" alt="Johnnie Walker logo"></a>
+            <button class="button_30" type="button"><p class="sr-only">Open search header</p></button>
+        </div> <!-- 기존 헤더 -->
+    </header> <!-- 헤더 -->
+
+    <!-- 오버레이 -->
+    <div id="overlay" class="fixed"></div>
+
+    <!-- 사이드 메뉴 -->
+    <nav id="navigation" class="fixed">
+        <!-- 닫기 버튼 -->
+        <div>
+            <button class="button_30" type="button"><p class="sr-only">Close Side Menu</p></button>
+        </div> <!-- 닫기 버튼 -->
+        
+        <!-- 컨테이너 -->
+        <div>
+            <!-- 메인메뉴 -->
+            <ul id="sideMain">
+                <li tabindex="0">위스키</li>
+                <li tabindex="0">기프트</li>
+                <li tabindex="0">이야기들</li>
+                <li tabindex="0">위스키 가이드</li>
+            </ul> <!-- 메인메뉴 -->
+    
+            <!-- 서브메뉴 -->
+            <ul class="sideSub">
+                <li tabindex="0">위스키</li>
+                <li><a href="#History">전체 위스키</a></li>
+                <li><a href="#Type">리미티드 에디션</a></li>
+                <li><a href="#Make">대표 제품군</a></li>
+            </ul> <!-- 서브메뉴 -->
+            
+            <!-- 서브메뉴 -->
+            <ul class="sideSub">
+                <li tabindex="0">기프트</li>
+                <li><a href="#History">브랜드 기프트 컬렉션</a></li>
+            </ul> <!-- 서브메뉴 -->
+
+            <!-- 서브메뉴 -->
+            <ul class="sideSub">
+                <li tabindex="0">이야기들</li>
+                <li><a href="#History">로버트 운과 함께하는 비하인드 스토리</a></li>
+            </ul> <!-- 서브메뉴 -->
+            
+            <!-- 서브메뉴 -->
+            <ul class="sideSub">
+                <li tabindex="0">위스키 가이드</li>
+                <li><a href="#History">위스키의 역사</a></li>
+                <li><a href="#Type">위스키 종류</a></li>
+                <li><a href="#Make">위스키가 만들어지는 과정</a></li>
+                <li><a href="#Enjoy">위스키 즐기는 법</a></li>
+                <li><a href="#ScotchWhisky">블렌디드 스카치 위스키</a></li>
+                <li><a href="#BrandStory">브랜드 스토리</a></li>
+            </ul> <!-- 서브메뉴 -->
+        </div>
+    </nav> <!-- 사이드 메뉴(네비게이션) -->
+
+    <!-- 배너 슬라이드 -->
+    <section id="mainBanner" class="marginB_100">
+        <!-- 배너 목록 -->
+        <ul id="bannerList"></ul>
+
+        <!-- 인디케이터 -->
+        <ul id="indicator"></ul>
+    </section> <!-- 이미지 슬라이드 -->
+
+    <!-- 위스키 컬렉션 -->
+    <section id="whiskey" class="layout marginB_100">
+        <!-- 페이지 타이틀 -->
+        <h1>Whiskey collection</h1>
+
+        <!-- 컨테이너 -->
+        <div>
+            <!-- 이전 버튼 -->
+            <button class="button_50" type="button">
+                <p class="sr-only">Prev whiskey</p>
+                <svg viewBox="0 0 15 25" fill="#fff">
+                    <path d="M14.7.2c.4.4.4,1,0,1.4h0L2.6,12.4l12.1,10.9c.4.4.4,1,0,1.4-.4.4-1.1.4-1.5,0L.3,13.1c-.4-.4-.4-1,0-1.4H.3L13.2.2c.4-.4,1.1-.4,1.5,0h0"/>
+                </svg>
+            </button> <!-- 이전 버튼 -->
+
+            <!-- 위스키 슬라이드 컨테이너 -->
+            <div>
+                <!-- 위스키 슬라이드 목록 -->
+                <ul id="whiskeyList"></ul>
+            </div> <!-- 위스키 슬라이드 컨테이너 -->
+
+            <!-- 다음 버튼 -->
+            <button class="button_50" type="button">
+                <p class="sr-only">Next whiskey</p>
+                <svg viewBox="0 0 15 25" fill="#fff">
+                    <path d="M.3.3C.7-.1,1.4-.1,1.8.3h0l12.9,11.5c.4.4.4,1,0,1.4h0L1.8,24.7c-.4.4-1.1.4-1.5,0s-.4-1,0-1.4l12.1-10.8L.3,1.6C0,1.3,0,.7.3.3H.3"/>
+                </svg>
+            </button> <!-- 다음 버튼 -->
+        </div> <!-- 컨테이너 -->
+    </section> <!-- 위스키 컬렉션 -->
+
+    <!-- 브랜드 스토리 -->
+    <section id="story" class="marginB_100">
+        <!-- 페이지 타이틀 -->
+        <h1>Johnnie walker's story</h1>
+
+        <!-- 브랜드 스토리 목록 -->
+        <ul id="storyList"></ul>
+    </section> <!-- 브랜드 스토리 -->
+
+    <!-- 위스키 관련 -->
+    <section class="layout marginB_100">
+        <!-- 페이지 타이틀 -->
+        <h1>About whiskey</h1>
+
+        <!-- 위스키 관련 목록 -->
+        <ul id="aboutList">
+            <li><a href="#History">
+                <img src="./img/Home/AboutWhiskey/History.jpg" alt="History">
+                <p>위스키의 역사</p>
+                <svg viewBox="0 0 8 13" fill="#ffbf00">
+                    <path d="M0.2,0.1c0.2-0.2,0.6-0.2,0.8,0l0,0l6.9,6c0.2,0.2,0.2,0.5,0,0.7l0,0l-6.9,6c-0.2,0.2-0.6,0.2-0.8,0s-0.2-0.5,0-0.7l6.5-5.6L0.2,0.9C-0.1,0.7-0.1,0.3,0.2,0.1L0.2,0.1"/>
+                </svg>
+            </a></li>
+            <li><a href="#Type">
+                <img src="./img/Home/AboutWhiskey/Type.jpg" alt="Type">
+                <p>위스키의 종류</p>
+                <svg viewBox="0 0 8 13" fill="#ffbf00">
+                    <path d="M0.2,0.1c0.2-0.2,0.6-0.2,0.8,0l0,0l6.9,6c0.2,0.2,0.2,0.5,0,0.7l0,0l-6.9,6c-0.2,0.2-0.6,0.2-0.8,0s-0.2-0.5,0-0.7l6.5-5.6L0.2,0.9C-0.1,0.7-0.1,0.3,0.2,0.1L0.2,0.1"/>
+                </svg>
+            </a></li>
+            <li><a href="#Make">
+                <img src="./img/Home/AboutWhiskey/Make.jpg" alt="Make">
+                <p>위스키 제조과정</p>
+                <svg viewBox="0 0 8 13" fill="#ffbf00">
+                    <path d="M0.2,0.1c0.2-0.2,0.6-0.2,0.8,0l0,0l6.9,6c0.2,0.2,0.2,0.5,0,0.7l0,0l-6.9,6c-0.2,0.2-0.6,0.2-0.8,0s-0.2-0.5,0-0.7l6.5-5.6L0.2,0.9C-0.1,0.7-0.1,0.3,0.2,0.1L0.2,0.1"/>
+                </svg>
+            </a></li>
+            <li><a href="#Enjoy">
+                <img src="./img/Home/AboutWhiskey/Enjoy.jpg" alt="Enjoy">
+                <p>위스키 즐기는법</p>
+                <svg viewBox="0 0 8 13" fill="#ffbf00">
+                    <path d="M0.2,0.1c0.2-0.2,0.6-0.2,0.8,0l0,0l6.9,6c0.2,0.2,0.2,0.5,0,0.7l0,0l-6.9,6c-0.2,0.2-0.6,0.2-0.8,0s-0.2-0.5,0-0.7l6.5-5.6L0.2,0.9C-0.1,0.7-0.1,0.3,0.2,0.1L0.2,0.1"/>
+                </svg>
+            </a></li>
+        </ul> <!-- 위스키 관련 목록 -->
+    </section> <!-- About whiskey -->
+
+    <!-- 푸터 -->
+    <footer id="footer">
+        <!-- 컨테이너 -->
+        <div class="layout">
+            <!-- 로고 -->
+            <img src="./img/Logo/JohnnieWalker(Footer).svg" alt="Johnnie Walker logo">
+
+            <!-- 푸터 메뉴 목록 -->
+            <ul id="footerMenuList">
+                <li>
+                    <p>국가/지역</p>
+                    <ul>
+                        <li><a href="#Korea">Korea</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <p>팔로우하기</p>
+                    <ul>
+                        <li><a class="footerSNS" href="#Instagram">
+                            <img src="./img/Logo/Instagram.svg" alt="Instagram">
+                            <p>인스타그램</p>
+                        </a></li>
+                        <li><a class="footerSNS" href="#Youtube">
+                            <img src="./img/Logo/Youtube.svg" alt="Youtube">
+                            <p>유튜브</p>
+                        </a></li>
+                        <li><a class="footerSNS" href="#Facebook">
+                            <img src="./img/Logo/Facebook.svg" alt="Facebook">
+                            <p>페이스북</p>
+                        </a></li>
+                    </ul>
+                </li>
+                <li>
+                    <p>개인정보 및 접근성</p>
+                    <ul>
+                        <li><a href="#사용조건">사용조건</a></li>
+                        <li><a href="#개인정보보호센터">Diageo 개인정보 보호 센터</a></li>
+                        <li><a href="#쿠키공지">개인정보 보호 및 쿠키 공지</a></li>
+                        <li><a href="#가이드라인">커뮤니티 가이드라인</a></li>
+                        <li><a href="#접근성">접근성</a></li>
+                        <li><a href="#개인정보보호설정">개인정보 보호 설정</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <p>지속가능성</p>
+                    <ul>
+                        <li><a href="#개요/소개">개요/소개</a></li>
+                        <li><a href="#복원">복원</a></li>
+                        <li><a href="#혁신">혁신</a></li>
+                        <li><a href="#감축">감축</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <p>책임 있는 음주</p>
+                    <ul>
+                        <li><a href="#책임감">책임감 있는 음주</a></li>
+                        <li><a href="#DRINKIQ">DRINKIQ</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <p>디아지오</p>
+                    <ul>
+                        <li><a href="#TheBar">THE BAR.COM</a></li>
+                    </ul>
+                </li>
+            </ul> <!-- 푸터 메뉴 목록 -->
+        </div> <!-- 컨테이너 -->
+    </footer> <!-- 푸터 -->
+</body>
+</html>

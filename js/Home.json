@@ -1,0 +1,104 @@
+[
+    {
+        "key": "mainBanner",
+        "source": [
+            {
+                "address": "./img/Home/ImageSlide/BlueLabel.jpg",
+                "alt": "Blue label",
+                "href": "#BlueLabel"
+            },
+            {
+                "address": "./img/Home/ImageSlide/BlackLabel.jpg",
+                "alt": "Black label",
+                "href": "#BlackLabel"
+            },
+            {
+                "address": "./img/Home/ImageSlide/GoldLabel.jpg",
+                "alt": "Gold label",
+                "href": "#GoldLabel"
+            }
+        ]
+    },
+    {
+        "key": "whiskey",
+        "source": [
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/RedLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/RedLabel.png",
+                "alt": "Red Label",
+                "name": "조니워커 레드",
+                "href": "./about.html"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/BlackLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/BlackLabel.png",
+                "alt": "Black Label",
+                "name": "조니워커 블랙",
+                "href": "#BlackLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/DoubleBlack.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/DoubleBlack.png",
+                "alt": "Double Black",
+                "name": "조니워커 더블 블랙",
+                "href": "#DoubleBlack"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/GoldLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/GoldLabel.png",
+                "alt": "Gold Label",
+                "name": "조니워커 골드 리저브",
+                "href": "#GoldLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/GreenLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/GreenLabel.png",
+                "alt": "Green Label",
+                "name": "조니워커 그린",
+                "href": "#GreenLabel"
+            },
+            {
+                "imageAddress": "./img/Whiskey/SlideImage/BlueLabel.jpg",
+                "overlayAddress" : "./img/Whiskey/OverlayImage/BlueLabel.png",
+                "alt": "Blue Label",
+                "name": "조니워커 블루",
+                "href": "#BlueLabel"
+            }
+        ]
+    },
+    {
+        "key": "brandStory",
+        "source": [
+            {
+                "title": "Johnnie Walker",
+                "contents": "조니워커는 1820년 존 워커가 스코틀랜드 킬마녹에 식료품점을 열며 시작되었습니다. 그는 품질이 일정하지 않던 당시 위스키의 한계를 극복하고자 일정한 맛을 내는 '블렌딩' 방식을 도입했습니다. 1857년 가업을 이어받은 아들 알렉산더는 산업 혁명의 변화를 기회로 삼아 브랜드 성장을 이끌었습니다.",
+                "image": "./img/Home/BrandStory/Contents/JohnnieWalker's.jpg",
+                "alt": "Johnnie Walker"
+            },
+            {
+                "title": "Progress & Challenge",
+                "contents": "조니워커는 멈추지 않고 앞으로 나아가는 진보와 낙관주의를 가장 중요한 가치로 삼습니다. 200년 전 작은 식료품점에서 시작해 세계적인 브랜드가 되기까지 보여준 끊임없는 도전 정신은 브랜드의 정체성 그 자체입니다.",
+                "image": "./img/Home/BrandStory/Contents/Progress&Challenge.jpg",
+                "alt": "Progress & Challenge"
+            },
+            {
+                "title": "Innovation",
+                "contents": "조니워커는 기존의 틀을 깨는 혁신을 추구합니다. 배송 효율과 파손 방지를 위해 도입한 사각 병 디자인은 실용주의적 혁신을 보여줍니다. 관습을 깨고 도입한 24도 기울어진 라벨은 정점을 향해 나아가는 진취적인 태도를 시각화한 결과물입니다. ",
+                "image": "./img/Home/BrandStory/Contents/Innovation.jpg",
+                "alt": "Innovation"
+            },
+            {
+                "title": "Quality & Standards",
+                "contents": "창립자 존 워커가 가졌던 \"언제 어디서나 신뢰할 수 있는 완벽한 한 잔을 만들겠다\"는 약속을 지키는 것입니다. 수백만개의 오크통 중 극소수만을 엄선하여 품질을 유지하는 조니워커의 블렌딩 기술은 타협하지 않는 기준을 상징합니다.",
+                "image": "./img/Home/BrandStory/Contents/Quality&Standards.jpg",
+                "alt": "Quality & Standards"
+            },
+            {
+                "title": "Companion",
+                "contents": "조니워커는 성공을 목적지가 아닌 과정으로 정의하며, 자신만의 속도로 새로운 길을 개척하는 모든 이들의 여정에 함께하는 동반자가 되는 것을 가치 있게 여깁니다. 이러한 가치들은 당당히 앞을 향해 걷는 '스트라이딩 맨(Striding Man)' 로고를 통해 시각적으로 구현되어 전 세계에 전달되고 있습니다.",
+                "image": "./img/Home/BrandStory/Contents/Companion.jpg",
+                "alt": "Companion"
+            }
+        ]
+    }
+]

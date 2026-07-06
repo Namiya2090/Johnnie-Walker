@@ -1,0 +1,384 @@
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+:root {
+    --main-color: #ffdc73;
+    --first-sub-color: #000;
+    --second-sub-color: #f2ebce;
+    --background-color: #fcf7e3;
+    --white-color: #fff;
+
+    --font-size-16px: 1rem;
+    --font-size-18px: 1.125rem;
+    --font-size-20px: 1.25rem;
+    --font-size-25px: 1.5625rem;
+    --font-size-40px: 2.5rem;
+    --font-size-30px: 1.875rem;
+    --font-size-50px: 3.125rem;
+    --font-size-70px: 4.375rem;
+
+    --font-weight-light: 300;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+
+    --animate: 200ms ease-in-out;
+}
+
+/* ------------------------------ */
+
+/* 레이아웃 */
+.layout { width: 1320px; margin: 0 auto; }
+
+/* 정중앙 배치 */
+.deadCenter {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* margin */
+.marginB_100 { margin-bottom: 100px; }
+
+/* 고정 요소 */
+.fixed {
+    position: fixed;
+    top: 0; left: 0;
+}
+
+/* ------------------------------ */
+
+/* 폰트 */
+body {
+    font-family: 'Carmen Sans', sans-serif;
+    font-size: var(--font-size-16px);
+    font-weight: var(--font-weight-light);
+    background-color: var(--background-color);
+}
+
+a {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* ------------------------------ */
+
+/* 페이지 타이틀 */
+h1 {
+    margin-bottom: 70px;
+    font-family: 'Cinzel', sans-serif;
+    font-size: var(--font-size-70px);
+    font-weight: var(--font-weight-semibold);
+    text-align: center;
+}
+
+/* ------------------------------ */
+
+/* 버튼 요소, 인풋 요소 */
+button, input {
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+button { cursor: pointer; }
+
+/* 버튼 글자 제거 */
+.sr-only {
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+/* 버튼 */
+.button_15 { width: 15px; height: 15px; }
+
+.button_30 {
+    width: 30px; height: 30px;
+    background: no-repeat center / contain;
+}
+
+.button_50 {
+    width: 50px; height: 50px;
+    background-color: var(--first-sub-color);
+}
+
+/* 버튼 마우스 효과 */
+.button_50:is(:hover, :focus-visible) { background-color: var(--main-color); }
+.button_50:is(:hover, :focus-visible) > svg { fill: var(--first-sub-color); }
+
+/* ------------------------------ */
+
+/* 헤더 */
+#header {
+    z-index: 1;
+    width: 100%; height: 70px;
+    background-color: var(--main-color);
+}
+
+/* 헤더 컨테이너 */
+#header > div.container {
+    position: relative;
+    display: flex;
+    align-items: center; justify-content: space-between;
+    min-width: 1320px; height: 100%;
+    padding: 0 60px;
+    background-color: var(--main-color);
+}
+
+/* 검색 헤더, 기본 헤더 */
+#SHeader, #DHeader{ top: -100%; }
+
+/* 검색 헤더 */
+#SHeader { z-index: 1; transition: top var(--animate); }
+
+/* 검색 헤더 활성화 */
+#SHeader.on { top: 0; }
+
+/* 검색 헤더 조니워커 로고 */
+#SHeader > img { height: 40px; }
+
+/* 검색창 */
+#searchForm {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* 입력창 */
+#searchForm > input {
+    width: 350px; height: 40px;
+    padding: 0 17px;
+    background-color: var(--background-color);
+    outline: none;
+    font-family: 'Carmen Sans', sans-serif;
+    font-size: var(--font-size-16px);
+}
+
+/* 입력창 플레이스 홀더 */
+#searchForm > input::placeholder {
+    font-family: 'Cinzel', sans-serif;
+    font-size: var(--font-size-18px);
+    font-weight: var(--font-weight-regular);
+    color: #999;
+}
+
+/* 입력창 활성화 */
+#searchForm > input:focus::placeholder { color: transparent; }
+
+/* 검색 버튼 */
+#searchForm > button { background-image: url("../img/Icon/Search.svg"); }
+
+/* 검색 헤더 닫기 버튼 */
+#SHeader > button { background-image: url("../img/Icon/Close.svg"); }
+
+/* 사이드 메뉴 열기 버튼 */
+#DHeader > button:first-child { background-image: url("../img/Icon/SideMenu.svg"); }
+
+/* 검색 헤더 활성화 버튼 */
+#DHeader > button:last-child { background-image: url("../img/Icon/Search.svg"); }
+
+/* 기본 헤더 조니워커 로고 */
+#DHeader > a { width: 230px; height: 32px; }
+#DHeader > a > img { width: 100%; height: 100%; }
+
+/* ------------------------------ */
+
+/* 오버레이 */
+#overlay {
+    z-index: 2;
+    display: none;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+}
+
+/* ------------------------------ */
+
+/* 사이드 메뉴 */
+#navigation {
+    z-index: 3;
+    bottom: 0;
+    width: 400px;
+    margin-left: -400px;
+    background-color: var(--second-sub-color);
+    overflow: hidden;
+    font-weight: var(--font-weight-regular);
+    transition: margin var(--animate);
+}
+
+/* 사이드 메뉴 활성화 */
+#navigation.on { margin-left: 0; }
+
+/* 사이드 메뉴 닫기 버튼 */
+#navigation > div:first-child {
+    display: flex;
+    align-items: center;
+    height: 70px;
+    padding: 0 30px;
+}
+
+#navigation > div:first-child > button { background-image: url("../img/Icon/Close.svg"); }
+
+/* 컨테이너 */
+#navigation > div:last-child {
+    display: flex;
+    width: 200%;
+    transition: margin var(--animate);
+}
+
+/* 컨테이너 활성화 */
+#navigation > div:last-child.on { margin-left: -100%; }
+
+/* 메인 메뉴, 서브 메뉴 목록 */
+#sideMain, .sideSub { width: 50%; }
+
+/* 서브메뉴 목록 */
+.sideSub { display: none; }
+.sideSub.on { display: block; }
+
+/* 메인 메뉴, 서브 메뉴, 뒤로가기 항목 */
+#sideMain > li,
+.sideSub > li:first-child {
+    padding: 0 30px;
+    font-size: var(--font-size-25px);
+    line-height: 70px;
+}
+
+/* 메인 메뉴 항목 */
+#sideMain > li { background: url("../img/Icon/SideMenuExpand.svg") no-repeat right center / 15px; }
+
+/* 뒤로가기 항목 */
+.sideSub > li:first-child {
+    background: url("../img/Icon/SideMenuClose.svg") no-repeat left center / 15px;
+    text-indent: 35px;
+}
+
+/* 메인 메뉴, 뒤로가기 항목 */
+#sideMain > li, .sideSub > li:first-child { background-origin: content-box; cursor: pointer; }
+
+/* 서브 메뉴 항목 */
+.sideSub > li > a {
+    padding: 0 30px;
+    font-size: var(--font-size-20px);
+    line-height: 50px;
+}
+
+/* 사이드 메뉴 항목의 마우스 효과 */
+#sideMain > li:is(:hover, :focus-visible), .sideSub > li:is(:hover, :focus-visible) { background-color: var(--main-color); }
+
+/* ------------------------------ */
+
+/* 위스키 */
+
+/* 컨테이너 */
+#whiskey > div { display: flex; justify-content: space-between; }
+
+/* 위스키 슬라이드 버튼 */
+#whiskey > div > .button_50 { margin-top: 180px; }
+
+/* 위스키 슬라이드 버튼 아이콘 */
+#whiskey > div > .button_50 > svg { width: 15px; height: 25px; }
+
+/* 위스키 슬라이드 컨테이너 */
+#whiskey > div > div { width: 1132px; overflow: hidden; }
+
+/* 위스키 슬라이드 목록 */
+#whiskeyList { display: flex; gap: 44px; }
+
+/* 위스키 슬라이드 항목 */
+#whiskeyList > li { text-align: center; }
+
+/* 위스키 슬라이드 항목 이미지 배치 */
+#whiskeyList > li > a:nth-child(1) {
+    position: relative;
+    width: 250px; height: 400px;
+}
+
+/* 위스키 슬라이드 항목 이미지 오버레이 */
+#whiskeyList > li > a:nth-child(1) > div {
+    display: flex;
+    align-items: center; justify-content: center;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    transition: opacity var(--animate);
+}
+
+/* 위스키 슬라이드 항목 이미지 오버레이 마우스 효과 */
+#whiskeyList > li > a:nth-child(1):is(:hover, :focus-visible) > div { opacity: 1; }
+
+/* 위스키 슬라이드 항목 이름 */
+#whiskeyList > li > a:nth-child(2) {
+    display: inline-block;
+    padding: 20px 0;
+    margin: 0 auto;
+    font-size: var(--font-size-25px);
+}
+
+/* 더 알아보기 */
+#whiskeyList > li > a:nth-child(3) {
+    width: 250px;
+    background-color: var(--first-sub-color);
+    line-height: 50px;
+    color: var(--white-color);
+}
+
+/* 더 알아보기 마우스 효과 */
+#whiskeyList > li > a:nth-child(3):is(:hover, :focus-visible) {
+    background-color: var(--main-color);
+    color: var(--first-sub-color);
+}
+
+/* ------------------------------ */
+
+/* 푸터 */
+#footer {
+    width: 100%; height: 600px;
+    padding-top: 50px;
+    background: url("../img/Logo/FooterDeco.svg") no-repeat bottom center / auto 260px;
+    background-color: var(--first-sub-color);
+}
+
+/* 푸터 컨테이너 */
+#footer > div {
+    display: flex;
+    align-items: flex-start; justify-content: space-between;
+}
+
+/* 푸터 로고 */
+#footer > div > img { width: 88px; }
+
+/* 푸터 메뉴 목록 */
+#footerMenuList {
+    display: flex;
+    justify-content: space-between;
+    width: 1096px;
+}
+
+/* 푸터 메뉴 카테고리 */
+#footerMenuList > li > p {
+    margin-bottom: 30px;
+    font-size: var(--font-size-18px);
+    color: #ccc;
+}
+
+/* 푸터 메뉴 */
+#footerMenuList > li > ul > li > a {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: var(--white-color);
+}
+
+/* 푸터 SNS 메뉴 */
+#footerMenuList > li > ul > li > a.footerSNS { display: flex; gap: 10px; }
+
+/* 푸터 SNS 아이콘 */
+#footerMenuList > li > ul > li > a.footerSNS > img { width: 20px; }
+
+/* 푸터 메뉴 마우스 효과 */
+#footerMenuList > li > ul > li > a:is(:hover, :focus-visible) { text-decoration: underline; }

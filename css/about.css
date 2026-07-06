@@ -1,0 +1,248 @@
+@charset "utf-8";
+
+/* 레드라벨 정보 */
+#info {
+    margin-top: 70px;
+    background-color: var(--second-sub-color);
+}
+
+/* 컨테이너 */
+#info > div { display: flex; align-items: center; }
+
+/* 정보 이미지 슬라이드 컨테이너, 정보 내용 컨테이너 */
+#iImageSlide, #iContentContainer { width: 660px; height: 660px; }
+
+/* 정보 이미지 슬라이드 컨테이너 */
+#iImageSlide { position: relative; overflow: hidden; }
+
+/* 정보 이미지 슬라이드 버튼 목록 */
+#iImageSlide > ul:first-child {
+    position: absolute;
+    top: 50%; left: 20px;
+    transform: translateY(-50%);
+}
+
+/* 정보 이미지 슬라이드 버튼 항목 */
+#iImageSlide > ul:first-child > li:first-child { margin-bottom: 20px; }
+
+/* 정보 이미지 슬라이드 버튼 아이콘 */
+.button_50 > svg { width: 25px; height: 15px; }
+
+/* 정보 슬라이드 이미지 */
+#iImageList > li { width: 660px; height: 660px; }
+
+/* 정보 내용 컨테이너 */
+#iContentContainer {
+    display: inline-block;
+    height: min-content;
+    padding: 0 50px;
+}
+
+/* 정보 내용 컨테이너 단락 */
+#iContentContainer > p { margin-bottom: 30px; }
+
+/* 정보 내용 컨테이너 타이틀 */
+#iContentContainer > p:first-child { font-size: var(--font-size-50px); }
+
+/* 정보 내용 컨테이너 내용 */
+#iContentContainer > p:not(:first-child) {
+    width: 560px;
+    line-height: 25px;
+    word-break: keep-all;
+}
+
+/* 도수 및 공유 */
+#iContentContainer > div {
+    position: relative;
+    display: flex;
+    align-items: center; justify-content: space-between;
+}
+
+/* 도수 */
+#iContentContainer > div > p {
+    font-family: 'Cinzel', sans-serif;
+    font-size: var(--font-size-18px);
+    font-weight: var(--font-weight-regular);
+}
+
+/* 공유 버튼 */
+#iContentContainer > div > button {
+    width: 15px; height: 15px;
+    background: url("../img/Sub/Icon/Share.svg") no-repeat center / contain;
+}
+
+/* 툴팁 컨테이너 */
+#iContentContainer > div > div {
+    position: absolute;
+    top: calc(100% + 15px); right: 0;
+    display: none;
+}
+
+/* 툴팁 목록 */
+#tooltipList {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    padding: 8px 20px 10px 20px;
+    background-color: var(--first-sub-color);
+}
+
+/* 툴팁 목록 꾸밈 요소 */
+#tooltipList::after {
+    position: absolute;
+    top: -10px; right: 0;
+    content: "";
+    width: 10px; height: 10px;
+    border: 10px solid transparent;
+    border-right: 10px solid var(--first-sub-color);
+}
+
+/* 툴팁 버튼 */
+#tooltipList > li > button { width: 20px; height: 20px; }
+#tooltipList > li:nth-child(1) > button { background: url("../img/Sub/Icon/LetterEnvelop.svg") no-repeat center / contain; }
+#tooltipList > li:nth-child(2) > button { background: url("../img/Logo/Facebook.svg") no-repeat center / contain; }
+#tooltipList > li:nth-child(3) > button { background: url("../img/Sub/Icon/LinkCopy.svg") no-repeat center / contain; }
+
+/* ------------------------------ */
+
+/* 레드라벨 개요 */
+
+/* 컨테이너 */
+#overview > div {
+    display: flex;
+    align-items: center;
+}
+
+/* 내용 목록 */
+#overview > div > ul { margin: 0 50px; }
+
+/* 내용 항목 */
+#overview > div > ul > li:first-child { margin-bottom: 50px; }
+
+/* 내용 타이틀 */
+#overview > div > ul > li > p:first-child {
+    margin-bottom: 30px;
+    font-size: var(--font-size-30px);
+}
+
+/* 내용 */
+#overview > div > ul > li > p:last-child {
+    width: 560px;
+    line-height: 25px;
+    word-break: keep-all;
+}
+
+/* ------------------------------ */
+
+/* 배너 */
+#banner {
+    display: flex;
+    align-items: center;
+    width: 100%; min-width: 1320px;
+    height: 15.625vw; min-height: 206.25px;
+    background: url("../img/Sub/Banner.jpg") no-repeat center / contain;
+}
+
+/* 컨테이너 */
+#banner > ul { height: 100%; }
+
+/* 배너 텍스트 컨테이너 */
+#banner > ul > li { height: 50%; }
+
+/* 배너 텍스트 */
+#banner > ul > li > p {
+    display: inline-block;
+    font-family: 'LXGW WenKai KR', sans-serif;
+    font-size: var(--font-size-70px);
+}
+
+#banner > ul > li:first-child > p {
+    position: relative;
+    top: 36.67%;
+}
+#banner > ul > li:last-child > p {
+    position: relative;
+    top: 16.67%; left: 242px;
+}
+
+/* ------------------------------ */
+
+/* 위스키 경험 */
+#experience {
+    min-width: 1320px;
+    overflow: hidden;
+}
+
+/* 이미지 컨테이너 */
+#experience > div:nth-child(2) {
+    position: relative;
+}
+
+/* 병 이미지 */
+#experience > div:nth-child(2) > img {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    height: 150%;
+}
+
+/* 뒷 배경 목록 */
+#experienceBGList {
+    position: relative;
+    left: -25%;
+    z-index: -1;
+    display: flex;
+    width: 200%;
+    margin-top: 170px;
+}
+
+/* 뒷 배경 항목 */
+#experienceBGList > li { width: 25%; }
+
+/* 뒷 배경 이미지 */
+#experienceBGList > li > img { display: block; width: 100%; }
+
+/* 설명 슬라이드 */
+#experience > div:last-child {
+    display: flex;
+    justify-content: space-between;
+    width: 508px;
+    margin: 0 auto;
+    margin-top: 120px;
+}
+
+/* 설명 목록 컨테이너 */
+#experience > div:last-child > div {
+    width: 248px;
+    overflow: hidden;
+    text-align: center;
+    word-break: keep-all;
+}
+
+/* 설명 슬라이드 버튼 아이콘 */
+#experience > div:last-child > button > svg { width: 15px; height: 25px; }
+
+/* 설명 목록 */
+#experienceContentList { display: flex; width: 400%; }
+
+/* 설명 항목 */
+#experienceContentList > li { width: 100%; }
+
+/* 설명 타이틀 */
+#experienceContentList > li > p:first-child {
+    margin-bottom: 10px;
+    font-family: 'Cinzel', sans-serif;
+    font-size: var(--font-size-30px);
+    font-weight: var(--font-weight-medium);
+}
+
+/* 설명 내용 */
+#experienceContentList > li > p:last-child { line-height: 25px; }
+
+/* ------------------------------ */
+
+/* 전문가의 말 */
+#opinion { width: 100%; min-width: 1320px; }
+#opinion > img { display: block; width: 100%; }
+
+/* ------------------------------ */
